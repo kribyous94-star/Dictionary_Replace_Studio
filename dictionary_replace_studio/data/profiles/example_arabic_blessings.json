@@ -1,0 +1,51 @@
+{
+  "id": "example-arabic-blessings",
+  "name": "Arabic Blessings (French)",
+  "rules": [
+    {
+      "pattern": "ﷺ",
+      "replacement": "Que la prière et la paix soit sur lui",
+      "mode": "literal",
+      "case_sensitive": true,
+      "whole_word": false,
+      "enabled": true,
+      "priority": 1
+    },
+    {
+      "pattern": "ﷻ",
+      "replacement": "Qu'Il soit exalté",
+      "mode": "literal",
+      "case_sensitive": true,
+      "whole_word": false,
+      "enabled": true,
+      "priority": 2
+    },
+    {
+      "pattern": "رضي الله عنه",
+      "replacement": "qu'Allah soit satisfait de lui",
+      "mode": "literal",
+      "case_sensitive": true,
+      "whole_word": false,
+      "enabled": true,
+      "priority": 3
+    },
+    {
+      "pattern": "رضي الله عنها",
+      "replacement": "qu'Allah soit satisfait d'elle",
+      "mode": "literal",
+      "case_sensitive": true,
+      "whole_word": false,
+      "enabled": true,
+      "priority": 4
+    },
+    {
+      "pattern": "إن شاء الله",
+      "replacement": "si Allah le veut",
+      "mode": "literal",
+      "case_sensitive": true,
+      "whole_word": false,
+      "enabled": true,
+      "priority": 5
+    }
+  ]
+}

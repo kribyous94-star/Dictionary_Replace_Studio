@@ -1,0 +1,60 @@
+{
+  "id": "example-legal-abbreviations",
+  "name": "Legal Abbreviations (English)",
+  "rules": [
+    {
+      "pattern": "\\bCo\\.(?=\\s)",
+      "replacement": "Company",
+      "mode": "regex",
+      "case_sensitive": true,
+      "whole_word": false,
+      "enabled": true,
+      "priority": 1
+    },
+    {
+      "pattern": "\\bCorp\\.(?=\\s|$)",
+      "replacement": "Corporation",
+      "mode": "regex",
+      "case_sensitive": true,
+      "whole_word": false,
+      "enabled": true,
+      "priority": 2
+    },
+    {
+      "pattern": "\\bLtd\\.(?=\\s|$)",
+      "replacement": "Limited",
+      "mode": "regex",
+      "case_sensitive": true,
+      "whole_word": false,
+      "enabled": true,
+      "priority": 3
+    },
+    {
+      "pattern": "\\bInc\\.(?=\\s|$)",
+      "replacement": "Incorporated",
+      "mode": "regex",
+      "case_sensitive": true,
+      "whole_word": false,
+      "enabled": true,
+      "priority": 4
+    },
+    {
+      "pattern": "i\\.e\\.",
+      "replacement": "that is",
+      "mode": "regex",
+      "case_sensitive": false,
+      "whole_word": false,
+      "enabled": true,
+      "priority": 5
+    },
+    {
+      "pattern": "e\\.g\\.",
+      "replacement": "for example",
+      "mode": "regex",
+      "case_sensitive": false,
+      "whole_word": false,
+      "enabled": true,
+      "priority": 6
+    }
+  ]
+}
